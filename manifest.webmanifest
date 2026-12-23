@@ -1,1 +1,22 @@
-{"name": "Mon Univers Magique", "short_name": "Univers Magique", "start_url": "./index.html", "display": "standalone", "theme_color": "#5844bb", "lang": "fr"}
+{
+  "name": "Univers de Eben et Shanna",
+  "short_name": "Eben & Shanna",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8f4ff",
+  "theme_color": "#6751c9",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
