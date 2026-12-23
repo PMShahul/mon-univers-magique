@@ -1,1 +1,1 @@
-{"name": "Mon Univers Magique", "short_name": "Univers Magique", "start_url": "./index.html", "display": "standalone", "background_color": "#e9f4ff", "theme_color": "#6352c5", "lang": "fr"}
+{"name": "Mon Univers Magique", "short_name": "Univers Magique", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#eaf5ff", "theme_color": "#6049c6", "lang": "fr"}
