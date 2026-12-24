@@ -1,0 +1,2 @@
+Univers de Eben et Shanna V19 - Echecs pour enfants
+Publier tous les fichiers a la racine du depot GitHub PMShahul/mon-univers-magique. Remplacer index.html et sw.js; conserver les images et le manifest. Attendre GitHub Pages, actualiser Safari. Le monde Chateau des echecs apparait sur la page d accueil.
